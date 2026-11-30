@@ -1,0 +1,7 @@
+[toolchain]
+# bluer 0.16.1 (used by bluest 0.6.9 on Linux) fails to build on Rust 1.100.
+channel = "1.99.1"
+components = ["clippy", "rustfmt"]
+# CI cross-builds macOS packages for both architectures.
+targets = ["aarch64-apple-darwin", "x86_64-apple-darwin"]
+profile = "minimal"
